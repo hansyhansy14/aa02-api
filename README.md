@@ -1,27 +1,34 @@
-Weather App (Pygame)
+# Weather App (Pygame)
 
-A simple interactive weather application built with Python and Pygame. Enter a city, see the current weather, view fun images, and hear corresponding sounds!
+A simple and interactive **weather application** built with **Python** and **Pygame**.  
+Enter a city, view the current weather with images, and hear corresponding sounds.
 
-Features
+---
 
-Input a city directly in the Pygame window (City,Country format, e.g., Innsbruck,AT).
+## Features
 
-Fetch current temperature and weather description from OpenWeatherMap API.
+- Enter a city in the window (`City,Country` format, e.g., `Innsbruck,AT`).  
+- Fetch current **temperature** and **weather description** using the [OpenWeatherMap API](https://openweathermap.org/api).  
+- Display **weather images** for different conditions:
+  - Clear  
+  - Clouds  
+  - Rain / Drizzle  
+  - Thunderstorm  
+  - Snow  
+  - Mist / Fog  
+- Play **matching sound effects** for each weather condition.  
+- **Retry button** to enter a new city.  
+- Handle **invalid city input** gracefully with an error sound.  
 
-Display fun weather images for different weather conditions.
+---
 
-Play corresponding sounds (rain, sun, snow, etc.).
+## Requirements
 
-Retry button to enter a new city.
+- Python 3.x  
+- [Pygame](https://www.pygame.org/)  
+- [Requests](https://pypi.org/project/requests/)  
 
-Handles invalid city input gracefully with error sound.
+Install dependencies using pip:
 
-Requirements
-
-Python 3.x
-
-Pygame
-
-Requests
-
-Install dependencies via pip:
+```bash
+pip install pygame requests
